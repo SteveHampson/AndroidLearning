@@ -19,9 +19,12 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             AndroidLearningTheme {
+                val userName = "Steve"
+                val listName = "ToDo"
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Greeting(
-                        name = "Android",
+                        userName = userName,
+                        listName = listName,
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
@@ -31,9 +34,12 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
+fun Greeting(
+    userName: String,
+    listName: String,
+    modifier: Modifier = Modifier) {
     Text(
-        text = "Hello $name!",
+        text = "$userName's $listName list",
         modifier = modifier
     )
 }
@@ -42,6 +48,8 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
 @Composable
 fun GreetingPreview() {
     AndroidLearningTheme {
-        Greeting("Android")
+        Greeting(
+            "Steve",
+            listName = "ToDo")
     }
 }
