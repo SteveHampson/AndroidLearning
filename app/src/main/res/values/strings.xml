@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">AndroidLearning</string>
+    <string name="welcome_message">Welcome to the 2do list app</string>
 </resources>
